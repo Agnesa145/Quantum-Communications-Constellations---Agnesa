@@ -1,0 +1,7 @@
+numpy
+scipy
+sgp4
+networkx
+seaborn
+matplotlib
+# pykep nuk nevojitet: src/udp.py përdor një shim të vogël për pykep (shih README)
