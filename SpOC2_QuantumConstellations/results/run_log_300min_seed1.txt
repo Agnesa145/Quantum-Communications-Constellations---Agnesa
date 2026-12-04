@@ -1,0 +1,443 @@
+
+dim: 20 | të plota: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19] | log: [4, 9]
+Inicializim: 1334/3001 zgjidhje brenda kufizimeve dhe kutisë REF
+Fillimi: |front|=35 score=-5645.429
+gen     94 | |front|= 96 | score=-6082.0274
+gen    201 | |front|=100 | score=-6162.8187
+gen    311 | |front|=100 | score=-6208.9478
+gen    423 | |front|=100 | score=-6230.6142
+gen    535 | |front|=100 | score=-6251.2075
+gen    650 | |front|= 98 | score=-6262.9597
+gen    764 | |front|=100 | score=-6272.2732
+gen    876 | |front|=100 | score=-6276.2350
+gen    989 | |front|=100 | score=-6279.1653
+gen   1099 | |front|=100 | score=-6281.8938
+gen   1212 | |front|=100 | score=-6284.2924
+gen   1324 | |front|=100 | score=-6286.2419
+gen   1433 | |front|=100 | score=-6287.4985
+gen   1545 | |front|=100 | score=-6293.1355
+gen   1661 | |front|=100 | score=-6294.5285
+gen   1773 | |front|=100 | score=-6296.0133
+gen   1884 | |front|=100 | score=-6297.6241
+gen   1997 | |front|=100 | score=-6299.5465
+gen   2113 | |front|=100 | score=-6301.1678
+gen   2229 | |front|=100 | score=-6303.6472
+gen   2345 | |front|=100 | score=-6305.2788
+gen   2462 | |front|=100 | score=-6307.0365
+gen   2576 | |front|=100 | score=-6308.2329
+gen   2694 | |front|=100 | score=-6309.0350
+gen   2810 | |front|=100 | score=-6311.0022
+gen   2926 | |front|=100 | score=-6312.0260
+gen   3043 | |front|=100 | score=-6313.9834
+gen   3156 | |front|=100 | score=-6315.8313
+gen   3270 | |front|=100 | score=-6317.7945
+gen   3386 | |front|=100 | score=-6320.8222
+gen   3502 | |front|=100 | score=-6321.9219
+gen   3618 | |front|=100 | score=-6324.1879
+gen   3735 | |front|=100 | score=-6325.1725
+gen   3851 | |front|=100 | score=-6327.1849
+gen   3967 | |front|=100 | score=-6329.0042
+gen   4087 | |front|=100 | score=-6329.9349
+gen   4202 | |front|=100 | score=-6332.3709
+gen   4318 | |front|=100 | score=-6333.7945
+gen   4432 | |front|=100 | score=-6334.9339
+gen   4547 | |front|=100 | score=-6336.6375
+gen   4663 | |front|=100 | score=-6338.5385
+gen   4777 | |front|=100 | score=-6340.2565
+gen   4891 | |front|=100 | score=-6342.0164
+gen   5008 | |front|=100 | score=-6342.7649
+gen   5122 | |front|=100 | score=-6343.9349
+gen   5238 | |front|=100 | score=-6344.6439
+gen   5353 | |front|=100 | score=-6345.3525
+gen   5468 | |front|=100 | score=-6347.1106
+gen   5582 | |front|=100 | score=-6347.6396
+gen   5697 | |front|=100 | score=-6348.6938
+gen   5814 | |front|=100 | score=-6349.1395
+gen   5930 | |front|=100 | score=-6349.5400
+gen   6046 | |front|=100 | score=-6349.8175
+gen   6164 | |front|=100 | score=-6350.1171
+gen   6282 | |front|=100 | score=-6350.4302
+gen   6398 | |front|=100 | score=-6350.6052
+gen   6515 | |front|=100 | score=-6351.3570
+gen   6632 | |front|=100 | score=-6351.6247
+gen   6751 | |front|=100 | score=-6352.7445
+gen   6871 | |front|=100 | score=-6353.0155
+gen   6989 | |front|=100 | score=-6353.1340
+gen   7108 | |front|=100 | score=-6353.5510
+gen   7226 | |front|=100 | score=-6353.6556
+gen   7346 | |front|=100 | score=-6353.7270
+gen   7463 | |front|=100 | score=-6353.7647
+gen   7578 | |front|=100 | score=-6353.9053
+gen   7695 | |front|=100 | score=-6354.0811
+gen   7812 | |front|=100 | score=-6354.1803
+gen   7928 | |front|=100 | score=-6354.2013
+gen   8043 | |front|=100 | score=-6354.2379
+gen   8161 | |front|=100 | score=-6354.2565
+gen   8275 | |front|=100 | score=-6354.2736
+gen   8390 | |front|=100 | score=-6354.2842
+gen   8504 | |front|=100 | score=-6354.2954
+gen   8620 | |front|=100 | score=-6354.3130
+gen   8735 | |front|=100 | score=-6354.3558
+gen   8854 | |front|=100 | score=-6354.3947
+gen   8972 | |front|=100 | score=-6354.4112
+gen   9090 | |front|=100 | score=-6354.4944
+gen   9211 | |front|=100 | score=-6355.2063
+gen   9332 | |front|=100 | score=-6355.3228
+gen   9452 | |front|=100 | score=-6355.5128
+gen   9572 | |front|=100 | score=-6355.5945
+gen   9694 | |front|=100 | score=-6355.8723
+gen   9815 | |front|=100 | score=-6356.1290
+gen   9933 | |front|=100 | score=-6356.1588
+gen  10053 | |front|=100 | score=-6356.2634
+gen  10171 | |front|=100 | score=-6356.4001
+gen  10290 | |front|=100 | score=-6357.0691
+gen  10408 | |front|=100 | score=-6357.5972
+gen  10528 | |front|=100 | score=-6358.3834
+gen  10648 | |front|=100 | score=-6359.0669
+gen  10766 | |front|=100 | score=-6359.1007
+gen  10885 | |front|=100 | score=-6359.8860
+gen  11004 | |front|=100 | score=-6359.9474
+gen  11122 | |front|=100 | score=-6360.1526
+gen  11241 | |front|=100 | score=-6360.2553
+gen  11358 | |front|=100 | score=-6360.3284
+gen  11477 | |front|=100 | score=-6360.7900
+gen  11595 | |front|=100 | score=-6360.8734
+gen  11711 | |front|=100 | score=-6361.0842
+gen  11829 | |front|=100 | score=-6361.1947
+gen  11947 | |front|=100 | score=-6361.3196
+gen  12065 | |front|=100 | score=-6361.4022
+gen  12184 | |front|=100 | score=-6361.9022
+gen  12304 | |front|=100 | score=-6362.3323
+gen  12424 | |front|=100 | score=-6362.4050
+gen  12544 | |front|=100 | score=-6362.4597
+gen  12665 | |front|=100 | score=-6362.4829
+gen  12784 | |front|=100 | score=-6362.5592
+gen  12903 | |front|=100 | score=-6362.5925
+gen  13023 | |front|=100 | score=-6362.6087
+gen  13142 | |front|=100 | score=-6362.6250
+gen  13261 | |front|=100 | score=-6362.6377
+gen  13380 | |front|=100 | score=-6362.6631
+gen  13499 | |front|=100 | score=-6362.7413
+gen  13619 | |front|=100 | score=-6362.7827
+gen  13737 | |front|=100 | score=-6362.7960
+gen  13857 | |front|=100 | score=-6362.8283
+gen  13976 | |front|=100 | score=-6362.8469
+gen  14096 | |front|=100 | score=-6362.8887
+gen  14216 | |front|=100 | score=-6362.9419
+gen  14335 | |front|=100 | score=-6363.0494
+gen  14457 | |front|=100 | score=-6363.0671
+gen  14577 | |front|=100 | score=-6363.1306
+gen  14697 | |front|=100 | score=-6363.1975
+gen  14818 | |front|=100 | score=-6363.4303
+gen  14937 | |front|=100 | score=-6363.4944
+gen  15057 | |front|=100 | score=-6363.6241
+gen  15178 | |front|=100 | score=-6363.7196
+gen  15297 | |front|=100 | score=-6363.8043
+gen  15420 | |front|=100 | score=-6364.9796
+gen  15543 | |front|=100 | score=-6365.1954
+gen  15665 | |front|=100 | score=-6366.6536
+gen  15787 | |front|=100 | score=-6366.9671
+gen  15908 | |front|=100 | score=-6367.0926
+gen  16029 | |front|=100 | score=-6367.2646
+gen  16150 | |front|=100 | score=-6367.2857
+gen  16269 | |front|=100 | score=-6367.3101
+gen  16389 | |front|=100 | score=-6367.3703
+gen  16509 | |front|=100 | score=-6367.8603
+gen  16627 | |front|=100 | score=-6369.1203
+gen  16744 | |front|=100 | score=-6369.1417
+gen  16861 | |front|=100 | score=-6369.2716
+gen  16980 | |front|=100 | score=-6369.4528
+gen  17095 | |front|=100 | score=-6369.5630
+gen  17209 | |front|=100 | score=-6369.6623
+gen  17325 | |front|=100 | score=-6369.6988
+gen  17441 | |front|=100 | score=-6370.3060
+gen  17555 | |front|=100 | score=-6371.3266
+gen  17670 | |front|=100 | score=-6371.7295
+gen  17787 | |front|=100 | score=-6371.8063
+gen  17904 | |front|=100 | score=-6371.8413
+gen  18017 | |front|=100 | score=-6371.8959
+gen  18134 | |front|=100 | score=-6372.1236
+gen  18249 | |front|=100 | score=-6372.1994
+gen  18367 | |front|=100 | score=-6372.2116
+gen  18481 | |front|=100 | score=-6372.3039
+gen  18596 | |front|=100 | score=-6372.3477
+gen  18712 | |front|=100 | score=-6372.3994
+gen  18828 | |front|=100 | score=-6372.4764
+gen  18944 | |front|=100 | score=-6372.6373
+gen  19058 | |front|=100 | score=-6372.6812
+gen  19170 | |front|=100 | score=-6372.6929
+gen  19283 | |front|=100 | score=-6372.7031
+gen  19395 | |front|=100 | score=-6372.7823
+gen  19507 | |front|=100 | score=-6372.8241
+gen  19620 | |front|=100 | score=-6372.8782
+gen  19734 | |front|=100 | score=-6372.8840
+gen  19848 | |front|=100 | score=-6372.8879
+gen  19960 | |front|=100 | score=-6372.9757
+gen  20074 | |front|=100 | score=-6372.9907
+gen  20188 | |front|=100 | score=-6373.0218
+gen  20301 | |front|=100 | score=-6373.0307
+gen  20413 | |front|=100 | score=-6373.0792
+gen  20526 | |front|=100 | score=-6373.0881
+gen  20638 | |front|=100 | score=-6373.0916
+gen  20751 | |front|=100 | score=-6373.1142
+gen  20862 | |front|=100 | score=-6373.1382
+gen  20974 | |front|=100 | score=-6373.1437
+gen  21089 | |front|=100 | score=-6373.1516
+gen  21204 | |front|=100 | score=-6373.1622
+gen  21318 | |front|=100 | score=-6373.2725
+gen  21437 | |front|=100 | score=-6373.8774
+gen  21552 | |front|=100 | score=-6374.0681
+gen  21671 | |front|=100 | score=-6374.0757
+gen  21789 | |front|=100 | score=-6374.1929
+gen  21906 | |front|=100 | score=-6374.2373
+gen  22023 | |front|=100 | score=-6374.2476
+gen  22140 | |front|=100 | score=-6374.2515
+gen  22257 | |front|=100 | score=-6374.2507
+gen  22374 | |front|=100 | score=-6374.2570
+gen  22490 | |front|=100 | score=-6374.2656
+gen  22606 | |front|=100 | score=-6374.3329
+gen  22722 | |front|=100 | score=-6374.4555
+gen  22837 | |front|=100 | score=-6374.4598
+gen  22952 | |front|=100 | score=-6374.4823
+gen  23065 | |front|=100 | score=-6374.4847
+gen  23180 | |front|=100 | score=-6374.4863
+gen  23294 | |front|=100 | score=-6374.6711
+gen  23408 | |front|=100 | score=-6374.7255
+gen  23521 | |front|=100 | score=-6374.7321
+gen  23635 | |front|=100 | score=-6374.8681
+gen  23748 | |front|=100 | score=-6375.0050
+gen  23864 | |front|=100 | score=-6375.0066
+gen  23978 | |front|=100 | score=-6375.0102
+gen  24094 | |front|=100 | score=-6375.0127
+gen  24209 | |front|=100 | score=-6375.0149
+gen  24324 | |front|=100 | score=-6375.0351
+gen  24438 | |front|=100 | score=-6375.0427
+gen  24553 | |front|=100 | score=-6375.1129
+gen  24668 | |front|=100 | score=-6375.1242
+gen  24783 | |front|=100 | score=-6375.1690
+gen  24898 | |front|=100 | score=-6375.1684
+gen  25014 | |front|=100 | score=-6375.2837
+gen  25130 | |front|=100 | score=-6375.2835
+gen  25247 | |front|=100 | score=-6375.9465
+gen  25363 | |front|=100 | score=-6376.0869
+gen  25481 | |front|=100 | score=-6376.1408
+gen  25595 | |front|=100 | score=-6376.2442
+gen  25712 | |front|=100 | score=-6376.3636
+gen  25825 | |front|=100 | score=-6378.2399
+gen  25943 | |front|=100 | score=-6380.3689
+gen  26060 | |front|=100 | score=-6381.3977
+gen  26179 | |front|=100 | score=-6383.0383
+gen  26297 | |front|=100 | score=-6384.1686
+gen  26414 | |front|=100 | score=-6384.3522
+gen  26529 | |front|=100 | score=-6385.0706
+gen  26645 | |front|=100 | score=-6385.1616
+gen  26760 | |front|=100 | score=-6385.5035
+gen  26874 | |front|=100 | score=-6386.5005
+gen  26987 | |front|=100 | score=-6386.5243
+gen  27099 | |front|=100 | score=-6386.6365
+gen  27212 | |front|=100 | score=-6387.0887
+gen  27325 | |front|=100 | score=-6387.6588
+gen  27439 | |front|=100 | score=-6388.4581
+gen  27553 | |front|=100 | score=-6388.5404
+gen  27668 | |front|=100 | score=-6388.6768
+gen  27782 | |front|=100 | score=-6388.8678
+gen  27898 | |front|=100 | score=-6389.1239
+gen  28014 | |front|=100 | score=-6389.6540
+gen  28129 | |front|=100 | score=-6389.7155
+gen  28245 | |front|=100 | score=-6389.7959
+gen  28361 | |front|=100 | score=-6389.8092
+gen  28476 | |front|=100 | score=-6389.8364
+gen  28594 | |front|=100 | score=-6390.2359
+gen  28711 | |front|=100 | score=-6390.3652
+gen  28826 | |front|=100 | score=-6390.4164
+gen  28939 | |front|=100 | score=-6390.5337
+gen  29051 | |front|=100 | score=-6391.0560
+gen  29165 | |front|=100 | score=-6391.3907
+gen  29279 | |front|=100 | score=-6391.7633
+gen  29392 | |front|=100 | score=-6391.9435
+gen  29508 | |front|=100 | score=-6392.0329
+gen  29626 | |front|=100 | score=-6392.0458
+gen  29742 | |front|=100 | score=-6392.1428
+gen  29855 | |front|=100 | score=-6392.1804
+gen  29968 | |front|=100 | score=-6392.5281
+gen  30081 | |front|=100 | score=-6392.6380
+gen  30194 | |front|=100 | score=-6392.7094
+gen  30306 | |front|=100 | score=-6393.1056
+gen  30418 | |front|=100 | score=-6393.5782
+gen  30531 | |front|=100 | score=-6393.6488
+gen  30641 | |front|=100 | score=-6393.7880
+gen  30752 | |front|=100 | score=-6393.8187
+gen  30863 | |front|=100 | score=-6393.9569
+gen  30972 | |front|=100 | score=-6393.9822
+gen  31083 | |front|=100 | score=-6393.9994
+gen  31195 | |front|=100 | score=-6393.9990
+gen  31306 | |front|=100 | score=-6394.0295
+gen  31416 | |front|=100 | score=-6394.0400
+gen  31527 | |front|=100 | score=-6394.0704
+gen  31638 | |front|=100 | score=-6394.0829
+gen  31749 | |front|=100 | score=-6394.1406
+gen  31861 | |front|=100 | score=-6394.1502
+gen  31973 | |front|=100 | score=-6394.2979
+gen  32084 | |front|=100 | score=-6394.2971
+gen  32196 | |front|=100 | score=-6394.5899
+gen  32309 | |front|=100 | score=-6394.9686
+gen  32420 | |front|=100 | score=-6395.0669
+gen  32531 | |front|=100 | score=-6395.2387
+gen  32638 | |front|=100 | score=-6395.2533
+gen  32750 | |front|=100 | score=-6395.4168
+gen  32861 | |front|=100 | score=-6395.5021
+gen  32970 | |front|=100 | score=-6395.7516
+gen  33082 | |front|=100 | score=-6396.3284
+gen  33193 | |front|=100 | score=-6396.3629
+gen  33304 | |front|=100 | score=-6396.3882
+gen  33415 | |front|=100 | score=-6396.4370
+gen  33525 | |front|=100 | score=-6396.4469
+gen  33637 | |front|=100 | score=-6396.4699
+gen  33750 | |front|=100 | score=-6396.6090
+gen  33861 | |front|=100 | score=-6396.6600
+gen  33973 | |front|=100 | score=-6396.6628
+gen  34082 | |front|=100 | score=-6396.6741
+gen  34191 | |front|=100 | score=-6396.6819
+gen  34301 | |front|=100 | score=-6396.8815
+gen  34410 | |front|=100 | score=-6396.8977
+>>> CMA-ES polish: 100 pika, 10 dimensione reale
+sweep numrash | |front|=100 | score=-6397.1390
+transplant    | |front|=100 | score=-6399.2647
+triple (S,P,F)| |front|=100 | score=-6399.2647
+orakull rover | |front|=100 | score=-6399.2745
+sweep numrash | |front|=100 | score=-6399.2745
+transplant    | |front|=100 | score=-6399.7786
+triple (S,P,F)| |front|=100 | score=-6399.9867
+orakull rover | |front|=100 | score=-6399.9993
+sweep numrash | |front|=100 | score=-6399.9993
+transplant    | |front|=100 | score=-6400.0736
+triple (S,P,F)| |front|=100 | score=-6400.0878
+orakull rover | |front|=100 | score=-6400.3355
+sweep numrash | |front|=100 | score=-6400.3355
+transplant    | |front|=100 | score=-6400.3671
+triple (S,P,F)| |front|=100 | score=-6400.4466
+orakull rover | |front|=100 | score=-6400.4466
+polish rr   3 | |front|=100 | score=-6400.4466
+polish rr   3 | |front|=100 | score=-6400.4466
+polish rr   3 | |front|=100 | score=-6400.4466
+polish rr   3 | |front|=100 | score=-6400.4466
+polish rr   3 | |front|=100 | score=-6400.4466
+sweep numrash | |front|=100 | score=-6400.4466
+transplant    | |front|=100 | score=-6400.4943
+triple (S,P,F)| |front|=100 | score=-6400.4943
+orakull rover | |front|=100 | score=-6400.4943
+sweep numrash | |front|=100 | score=-6400.4943
+transplant    | |front|=100 | score=-6400.4740
+triple (S,P,F)| |front|=100 | score=-6400.4740
+orakull rover | |front|=100 | score=-6400.4740
+sweep numrash | |front|=100 | score=-6400.4740
+transplant    | |front|=100 | score=-6400.4687
+triple (S,P,F)| |front|=100 | score=-6400.5545
+orakull rover | |front|=100 | score=-6400.5545
+sweep numrash | |front|=100 | score=-6400.5545
+transplant    | |front|=100 | score=-6400.5310
+triple (S,P,F)| |front|=100 | score=-6400.5310
+orakull rover | |front|=100 | score=-6400.5310
+polish rr   7 | |front|=100 | score=-6400.5310
+polish rr   7 | |front|=100 | score=-6400.5310
+polish rr   7 | |front|=100 | score=-6400.5310
+polish rr   7 | |front|=100 | score=-6400.5310
+polish rr   7 | |front|=100 | score=-6400.5310
+sweep numrash | |front|=100 | score=-6400.5310
+transplant    | |front|=100 | score=-6400.5554
+triple (S,P,F)| |front|=100 | score=-6400.5554
+orakull rover | |front|=100 | score=-6400.5554
+sweep numrash | |front|=100 | score=-6400.5554
+transplant    | |front|=100 | score=-6400.5554
+triple (S,P,F)| |front|=100 | score=-6400.7547
+orakull rover | |front|=100 | score=-6400.7547
+sweep numrash | |front|=100 | score=-6400.7547
+transplant    | |front|=100 | score=-6400.7365
+triple (S,P,F)| |front|=100 | score=-6400.7365
+orakull rover | |front|=100 | score=-6400.7365
+sweep numrash | |front|=100 | score=-6400.7365
+transplant    | |front|=100 | score=-6400.7088
+triple (S,P,F)| |front|=100 | score=-6400.7088
+orakull rover | |front|=100 | score=-6400.7088
+polish rr  11 | |front|=100 | score=-6400.7088
+polish rr  11 | |front|=100 | score=-6400.7088
+polish rr  11 | |front|=100 | score=-6400.7088
+polish rr  11 | |front|=100 | score=-6400.7088
+polish rr  11 | |front|=100 | score=-6400.7088
+sweep numrash | |front|=100 | score=-6400.7088
+transplant    | |front|=100 | score=-6400.6831
+triple (S,P,F)| |front|=100 | score=-6400.6831
+orakull rover | |front|=100 | score=-6400.6831
+sweep numrash | |front|=100 | score=-6400.6831
+transplant    | |front|=100 | score=-6400.6799
+triple (S,P,F)| |front|=100 | score=-6400.6799
+orakull rover | |front|=100 | score=-6400.6799
+sweep numrash | |front|=100 | score=-6400.6799
+transplant    | |front|=100 | score=-6400.6603
+triple (S,P,F)| |front|=100 | score=-6400.6796
+orakull rover | |front|=100 | score=-6400.6796
+sweep numrash | |front|=100 | score=-6400.6796
+transplant    | |front|=100 | score=-6400.6950
+triple (S,P,F)| |front|=100 | score=-6400.6950
+orakull rover | |front|=100 | score=-6400.6950
+polish rr  15 | |front|=100 | score=-6400.6950
+polish rr  15 | |front|=100 | score=-6400.6950
+polish rr  15 | |front|=100 | score=-6400.6950
+polish rr  15 | |front|=100 | score=-6400.6950
+polish rr  15 | |front|=100 | score=-6400.6950
+sweep numrash | |front|=100 | score=-6400.6950
+transplant    | |front|=100 | score=-6400.6900
+triple (S,P,F)| |front|=100 | score=-6400.6900
+orakull rover | |front|=100 | score=-6400.6900
+sweep numrash | |front|=100 | score=-6400.6900
+transplant    | |front|=100 | score=-6400.6942
+triple (S,P,F)| |front|=100 | score=-6400.6942
+orakull rover | |front|=100 | score=-6400.6942
+sweep numrash | |front|=100 | score=-6400.6942
+transplant    | |front|=100 | score=-6400.6757
+triple (S,P,F)| |front|=100 | score=-6400.6757
+orakull rover | |front|=100 | score=-6400.6757
+sweep numrash | |front|=100 | score=-6400.6757
+transplant    | |front|=100 | score=-6400.6636
+triple (S,P,F)| |front|=100 | score=-6400.6636
+orakull rover | |front|=100 | score=-6400.6636
+polish rr  19 | |front|=100 | score=-6400.6636
+polish rr  19 | |front|=100 | score=-6400.6636
+polish rr  19 | |front|=100 | score=-6400.6636
+polish rr  19 | |front|=100 | score=-6400.6636
+polish rr  19 | |front|=100 | score=-6400.6636
+sweep numrash | |front|=100 | score=-6400.6636
+transplant    | |front|=100 | score=-6400.6570
+triple (S,P,F)| |front|=100 | score=-6400.6570
+orakull rover | |front|=100 | score=-6400.6570
+sweep numrash | |front|=100 | score=-6400.6570
+transplant    | |front|=100 | score=-6400.6570
+triple (S,P,F)| |front|=100 | score=-6400.6570
+orakull rover | |front|=100 | score=-6400.6570
+sweep numrash | |front|=100 | score=-6400.6570
+transplant    | |front|=100 | score=-6400.6409
+triple (S,P,F)| |front|=100 | score=-6400.6409
+orakull rover | |front|=100 | score=-6400.6409
+sweep numrash | |front|=100 | score=-6400.6409
+transplant    | |front|=100 | score=-6400.6463
+triple (S,P,F)| |front|=100 | score=-6400.6463
+orakull rover | |front|=100 | score=-6400.6463
+polish rr  23 | |front|=100 | score=-6400.6463
+polish rr  23 | |front|=100 | score=-6400.6463
+polish rr  23 | |front|=100 | score=-6400.6463
+polish rr  23 | |front|=100 | score=-6400.6463
+polish rr  23 | |front|=100 | score=-6400.6463
+sweep numrash | |front|=100 | score=-6400.6463
+transplant    | |front|=100 | score=-6400.6402
+triple (S,P,F)| |front|=100 | score=-6400.6402
+orakull rover | |front|=100 | score=-6400.6402
+sweep numrash | |front|=100 | score=-6400.6402
+transplant    | |front|=100 | score=-6400.6402
+triple (S,P,F)| |front|=100 | score=-6400.6402
+orakull rover | |front|=100 | score=-6400.6402
+sweep numrash | |front|=100 | score=-6400.6402
+transplant    | |front|=100 | score=-6400.6402
+triple (S,P,F)| |front|=100 | score=-6400.6402
+orakull rover | |front|=100 | score=-6400.6402
+FUNDI: |front|=100 score=-6400.640209
+add Codeadd Markdown
