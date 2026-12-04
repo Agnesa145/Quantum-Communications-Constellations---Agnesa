@@ -1,0 +1,89 @@
+19:12:39 dim: 20 | të plota: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19] | log: [4, 9]
+19:12:41 Inicializim: 233/401 zgjidhje brenda kufizimeve dhe kutisë REF
+19:12:41 Fillimi: |front|=99 score=-6436.620
+19:12:41 >>> SLICE phase: 99 pika, 24 feta f2
+19:22:42 slice T=0.1256 | |front|=100 | best-so-far score=-6436.7494
+19:32:42 slice T=0.5300 | |front|=100 | best-so-far score=-6436.7660
+19:42:43 slice T=0.8000 | |front|=100 | best-so-far score=-6436.7854
+19:52:44 slice T=0.2330 | |front|=100 | best-so-far score=-6436.9072
+20:02:45 slice T=0.1038 | |front|=100 | best-so-far score=-6436.9313
+20:12:46 slice T=0.0866 | |front|=100 | best-so-far score=-6437.1530
+20:22:47 slice T=0.9500 | |front|=100 | best-so-far score=-6437.2126
+20:32:48 slice T=0.3054 | |front|=100 | best-so-far score=-6437.2242
+20:42:49 slice T=0.0039 | |front|=100 | best-so-far score=-6437.3648
+20:52:50 slice T=0.1434 | |front|=100 | best-so-far score=-6437.3648
+21:02:50 slice T=0.3382 | |front|=100 | best-so-far score=-6437.3648
+21:12:53 slice T=0.0376 | |front|=100 | best-so-far score=-6437.3648
+21:22:54 slice T=0.0315 | |front|=100 | best-so-far score=-6437.3769
+21:32:57 slice T=0.0018 | |front|=100 | best-so-far score=-6437.3909
+21:42:59 slice T=0.0184 | |front|=100 | best-so-far score=-6437.3909
+21:53:00 slice T=0.0597 | |front|=100 | best-so-far score=-6437.3989
+22:03:00 slice T=0.6600 | |front|=100 | best-so-far score=-6437.4061
+22:13:00 slice T=0.4564 | |front|=100 | best-so-far score=-6439.8014
+22:23:03 slice T=0.0003 | |front|=100 | best-so-far score=-6439.8014
+22:33:03 slice T=0.1682 | |front|=100 | best-so-far score=-6439.8045
+22:43:07 slice T=0.0101 | |front|=100 | best-so-far score=-6439.8045
+22:53:08 slice T=1.2400 | |front|=100 | best-so-far score=-6439.8489
+23:03:09 slice T=0.0725 | |front|=100 | best-so-far score=-6439.8620
+23:12:40 slice T=0.0477 | |front|=100 | best-so-far score=-6439.9044
+23:12:40 >>> CMA-ES polish: 100 pika, 10 dimensione reale
+23:15:32 sweep numrash | |front|=100 | score=-6440.0508
+23:15:59 transplant    | |front|=100 | score=-6440.0884
+23:17:17 triple (S,P,F)| |front|=100 | score=-6440.0884
+23:17:27 orakull rover | |front|=100 | score=-6440.0884
+23:20:13 sweep numrash | |front|=100 | score=-6440.0885
+23:20:39 transplant    | |front|=100 | score=-6440.1259
+23:21:58 triple (S,P,F)| |front|=100 | score=-6440.1259
+23:22:09 orakull rover | |front|=100 | score=-6440.1259
+23:25:00 sweep numrash | |front|=100 | score=-6440.1299
+23:25:27 transplant    | |front|=100 | score=-6440.1436
+23:26:48 triple (S,P,F)| |front|=100 | score=-6440.1436
+23:26:58 orakull rover | |front|=100 | score=-6440.1436
+23:29:49 sweep numrash | |front|=100 | score=-6440.1436
+23:30:17 transplant    | |front|=100 | score=-6440.2495
+23:31:37 triple (S,P,F)| |front|=100 | score=-6440.2495
+23:31:48 orakull rover | |front|=100 | score=-6440.2495
+23:31:53 polish rr   3 | |front|=100 | score=-6440.2495
+23:32:25 polish rr   3 | |front|=100 | score=-6440.2495
+23:32:56 polish rr   3 | |front|=100 | score=-6440.2495
+23:33:27 polish rr   3 | |front|=100 | score=-6440.2495
+23:33:58 polish rr   3 | |front|=100 | score=-6440.2495
+23:37:17 sweep numrash | |front|=100 | score=-6440.2495
+23:37:44 transplant    | |front|=100 | score=-6440.2240
+23:39:05 triple (S,P,F)| |front|=100 | score=-6440.2240
+23:39:16 orakull rover | |front|=100 | score=-6440.2240
+23:42:12 sweep numrash | |front|=100 | score=-6440.2495
+23:42:39 transplant    | |front|=100 | score=-6440.2561
+23:44:00 triple (S,P,F)| |front|=100 | score=-6440.2561
+23:44:11 orakull rover | |front|=100 | score=-6440.2561
+23:47:04 sweep numrash | |front|=100 | score=-6440.2561
+23:47:31 transplant    | |front|=100 | score=-6440.2517
+23:48:50 triple (S,P,F)| |front|=100 | score=-6440.2517
+23:49:00 orakull rover | |front|=100 | score=-6440.2517
+23:51:52 sweep numrash | |front|=100 | score=-6440.2561
+23:52:20 transplant    | |front|=100 | score=-6440.2572
+23:53:39 triple (S,P,F)| |front|=100 | score=-6440.2572
+23:53:50 orakull rover | |front|=100 | score=-6440.2572
+23:53:55 polish rr   7 | |front|=100 | score=-6440.2572
+23:54:27 polish rr   7 | |front|=100 | score=-6440.2572
+23:54:57 polish rr   7 | |front|=100 | score=-6440.2572
+23:55:27 polish rr   7 | |front|=100 | score=-6440.2572
+23:55:58 polish rr   7 | |front|=100 | score=-6440.2572
+23:59:16 sweep numrash | |front|=100 | score=-6440.2572
+23:59:44 transplant    | |front|=100 | score=-6440.2624
+00:01:04 triple (S,P,F)| |front|=100 | score=-6440.2624
+00:01:14 orakull rover | |front|=100 | score=-6440.2624
+00:04:07 sweep numrash | |front|=100 | score=-6440.2624
+00:04:35 transplant    | |front|=100 | score=-6440.2624
+00:05:54 triple (S,P,F)| |front|=100 | score=-6440.2624
+00:06:05 orakull rover | |front|=100 | score=-6440.2624
+00:09:02 sweep numrash | |front|=100 | score=-6440.2624
+00:09:30 transplant    | |front|=100 | score=-6440.2539
+00:10:50 triple (S,P,F)| |front|=100 | score=-6440.2539
+00:11:00 orakull rover | |front|=100 | score=-6440.2539
+00:12:39 sweep numrash | |front|=100 | score=-6440.2624
+00:12:39 transplant    | |front|=100 | score=-6440.2624
+00:12:40 triple (S,P,F)| |front|=100 | score=-6440.2624
+00:12:48 orakull rover | |front|=100 | score=-6440.2624
+00:12:48 best-so-far: score=-6440.262429
+00:12:48 FUNDI: |front|=100 score=-6440.262429
