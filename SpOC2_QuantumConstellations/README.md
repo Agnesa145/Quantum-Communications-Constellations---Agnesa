@@ -12,18 +12,18 @@ data/spoc2/constellations/rovers.txt   100 pozicionet e kandidatëve për rover
 notebooks/spoc2_kaggle_selfcontained.ipynb   notebook i gatshëm për Kaggle
 REPORT.md                     raporti i projektit
 docs/ALGORITHMS_AND_FORMULAS.md   formulat e problemit, pseudokodi, kompleksiteti dhe arsyetimi i algoritmeve
-solution/submission_BEST_-6447.27.json   ZGJIDHJA MË E MIRË (100 vektorë, score −6447.272375, GA 600 min + dy iterime feta f2 + rafinim)
-results/                      logjet e ekzekutimeve (300 min, A 600 min, B 600 min) dhe timeline e score-it të A
-notebooks/A_*, B_*, C_*       notebook-ë për ekzekutim të gjatë (seed 1/2) dhe bashkim
+solution/submission_BEST_-6447.27.json   ZGJIDHJA MË E MIRË (100 vektorë, score −6447.272375, GA 600 min + iterime feta f2 + rafinim + bashkim)
+results/                      logjet dhe zgjidhjet e ekzekutimeve (A, B, GA, L, M, N2, N3, bashkimi)
+notebooks/                    notebook-ët e ekzekutimeve në Kaggle dhe notebook-ët e verifikimit (VERIFY_with_official_udp, MERGE_AND_VERIFY)
 baselines/baseline_pymoo_nsga2.ipynb      baza NSGA-II me pymoo (−5986.8, 1920 vlerësime)
-notebooks/D_benchmark_algorithms.ipynb   krahasimi i 6 algoritmeve me të njëjtën kohë dhe seed
 ```
 
 ## Zgjidhja më e mirë
-`solution/submission_BEST_-6447.27.json`: 100 vektorë me 20 numra secili (formati i kërkuar nga ESA). Score −6447.272375 sipas evaluatorit tonë të shpejtë, që përputhet me UDP-në
-(diferenca relative 6e-16). Nuk është dorëzuar në portal. Ekzekutimi që e prodhoi: `python src/solver.py --udp src/udp.py --minutes 600 --algo ga --seed 1` (faza 1), pastaj `python src/solver.py --udp src/udp.py --minutes 300 --slice 0.9 --polish 0.1 --seed-file <dalja e fazës 1> --seed 5` (faza 2, notebook L)
-(rezultati ndryshon pak nga ekzekutimi në ekzekutim, sepse cikli është i bazuar në kohë).
-Për ta kontrolluar vetë me UDP-në origjinale: ngarko vektorët dhe thirr `fitness()` te `src/udp.py` (kërkon `pykep` ose `sgp4`).
+`solution/submission_BEST_-6447.27.json`: 100 vektorë me 20 numra secili (formati i kërkuar nga ESA). Score −6447.272375.
+Të 100 vektorët u kontrolluan me `fitness()` të UDP-së zyrtare (në Kaggle): 0 shkelje kufizimesh. Hipervolumi u llogarit me kod të thjeshtë Python (jo `pygmo`), me të njëjtën formulë. Nuk është dorëzuar në portal.
+
+Si u prodhua (pipeline): GA 600 min (`--algo ga`), pastaj përsëritje të fazës `--slice ... --polish ...` në disa iterime (notebook L, M, N2, N3), në fund bashkim me `--merge`. Rezultati ndryshon nga ekzekutimi në ekzekutim, sepse cikli është i bazuar në kohë. Hapat dhe seed-et e secilit notebook janë te `notebooks/` dhe `REPORT.md`.
+Për ta kontrolluar vetë: ekzekuto `notebooks/VERIFY_with_official_udp.ipynb` në Kaggle (kërkon `sgp4`).
 
 ## Ekzekutimi lokal
 ```
@@ -43,12 +43,10 @@ Accelerator = None. Për ekzekutim të gjatë përdor Save Version → Save & Ru
 Shënim: sesionet interaktive boshatisin `/kaggle/working` kur riniset, prandaj shkarko çdo `.json` të rëndësishëm.
 
 ## Dërgimi
-Ngarko `submission*.json` te optimise.esa.int (nuk u testua: portali nuk po lidhej) (maks. 100 vektorë). Formatin e JSON-it krahasoje me shembullin
-e platformës përpara se ta dërgosh.
+Ngarko `submission*.json` te portali ESA Optimise (maks. 100 vektorë; formati dhe kufiri duhen krahasuar me faqen e platformës përpara dërgimit).
 
 ## Rezultati
-Score më i mirë i matur me skedar në dorë: **−6447.272375** (100 zgjidhje; GA 600 min, pastaj dy iterime feta f2 + rafinim, 300 min secili; timeline te `results/scores_timeline_merge_N2_N3.log`). GA vetëm dha −6426.56. Memetic me 600 min dha −6425.081875 (`results/run_log_600min_A_seed1_polish04.txt`). Ekzekutimet 300-minutëshe dhanë −6400.64 dhe −6404.22; ekzekutimi 1 dha −6400.640209. Detaje, kufizime dhe çka mbetet e hapur: shih `REPORT.md`.
+Score më i mirë: **−6447.272375** (100 zgjidhje; GA 600 min, pastaj tre iterime feta f2 + rafinim, 300 min secili, pastaj bashkim N2+N3; timeline te `results/scores_timeline_merge_N2_N3.log`). Vetëm GA 600 min dha −6426.56; memetic 600 min dha −6425.08. Detaje, kufizime dhe çka mbetet e hapur: shih `REPORT.md`.
 
-## Licenca dhe burimet
-`src/udp.py` bazohet në UDP-në e ESA-s për SpOC 2. Kontrollo licencën e burimit origjinal para se ta publikosh publikisht.
-Zgjidh vetë licencën për kodin tënd (`solver.py`); nuk e kam zgjedhur unë.
+## Burimi
+`src/udp.py` është problemi zyrtar i sfidës ESA SpOC 2 (Quantum Communications Constellations), i marrë nga faqja e sfidës dhe i përfshirë këtu për ta ekzekutuar dhe verifikuar zgjidhjen. Kodi i zgjidhësit (`src/solver.py`) dhe analiza janë punë e jona.
