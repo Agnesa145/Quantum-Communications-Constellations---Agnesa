@@ -66,7 +66,7 @@ Gjetjet kryesore nga matjet:
 - **Iterimi i dytë (notebook M) nga zgjidhja L: −6440.26 (+3.1 mbi −6437.17).** Fillimi në M ishte −6436.62 me 99 pika, jo −6437.17 me 100: kur zgjidhja e L u rivlerësua në ekzekutimin e ri, **një pikë u refuzua si e papranueshme** (ndoshta kufizim kufitar; nuk e kemi diagnostikuar).
   Feta f2 e çuan në −6439.90 (kërcim +2.4 rreth orës 4 të fazës, pastaj përmirësime të vogla), rafinimi shtoi +0.36. Pra fitimet po zvogëlohen: GA→L +10.6, L→M +3.1 (ose +3.6 nga fillimi i M).
   Kjo sugjeron të verifikohet kufizimi i çdo zgjidhjeje të përfundimtare me UDP-në origjinale para dorëzimit.
-- **Iterimi i tretë: N2 −6447.14, N3 −6442.83 (nisur nga −6440.26, 300 min, seed 12/13).** Të dy janë përmirësime të mëdha, shumë më të mëdha se të dy iterimet e mëparshme (+3.1). N2 (feta 70% + rafinim 30%) fitoi +6.9, N3 (50%/50%) +2.6. Dy ekzekutime me log të ngjitur nga përdoruesi (−6445.11, −6445.56) nuk kanë skedar JSON në dorë. Ndryshimi mes seed-eve është i madh, prandaj paralelizimi ndihmon. Kontroll me UDP-në zyrtare i fronti −6440.26: 0/100 shkelje, marzhet ≥223 km (rovers) dhe ≥292 (satelitë). Fronti N2 ende nuk është verifikuar me UDP zyrtare.
+- **Iterimi i tretë: N2 −6447.14, N3 −6442.83 (nisur nga −6440.26, 300 min, seed 12/13).** Të dy janë përmirësime të mëdha, shumë më të mëdha se të dy iterimet e mëparshme (+3.1). N2 (feta 70% + rafinim 30%) fitoi +6.9, N3 (50%/50%) +2.6. Dy ekzekutime me log të ngjitur nga përdoruesi (−6445.11, −6445.56) nuk kanë skedar JSON në dorë. Ndryshimi mes seed-eve është i madh, prandaj paralelizimi ndihmon. Kontroll me UDP-në zyrtare i fronti −6440.26: 0/100 shkelje, marzhet ≥223 km (rovers) dhe ≥292 (satelitë). Fronti përfundimtar, bashkimi N2+N3, u verifikua më vonë me UDP zyrtare (shih fundin).
 - **Rafinimi shton pak.** Në A shtoi rreth 1.4 pikë (−6423.64 në −6425.08) dhe ngeci pas rreth 20 minutash. Pjesa tjetër e 240 minutave të rafinimit nuk ndryshoi asgjë.
   Prandaj `--polish 0.1` do t'i jepte më shumë kohë eksplorimit.
 - **Rregullimi best-so-far funksionon në UDP-në e vërtetë:** score-i final është i barabartë me best-so-far (−6425.081875).
@@ -89,44 +89,25 @@ janë brenda zhurmës (devijim 10 deri 28, vetëm 3 seed-e). Matja është vetë
 kështu që nuk dimë nëse GA do të arrinte −6425 me të njëjtin buxhet.
 
 ### Krahasimi me konkursin (ESA Optimise leaderboard)
-fcmaes −6466.645, ML Actonauts −6444.772, Team HRI −6382.697, theEs −6315.333, CGG −6270.739. Rezultati ynë −6425.08 është llogaritur me evaluatorin tonë (përputhet me UDP-në, diferenca 6e-16)
-dhe nuk është dorëzuar në portal; po të pranohej njësoj do të ishte i treti në këtë problem.
-
-- **Rafinimi:** në ekzekutimin 2 nga −6398.4 (fund i eksplorimit) në −6404.31 (më i miri gjatë rafinimit), final −6404.22; +5.6 pikë.
-
-Leaderboard-i publik i ESA-s që gjeta më herët: fcmaes −6466.6, ML Actonauts −6444.8, Team HRI −6382.7. Këto vlera NUK janë
-verifikuar nga burimi dhe portali Optimise nuk po lidhej, ndaj nuk ka renditje zyrtare. Nëse janë të sakta, −6404.2 do të vendosej
-pas dy të parëve dhe përpara Team HRI.
+Leaderboard-i ESA Optimise, siç e ngjiti përdoruesi (nuk e kemi verifikuar nga burimi): fcmaes −6466.645, vendi 2 −6451.437, ML Actonauts −6444.772, Team HRI −6382.697, theEs −6315.333, CGG −6270.739.
+Rezultati ynë −6447.272375 është llogaritur me evaluatorin tonë dhe është kontrolluar mbi 100 pikat me `udp.fitness` zyrtare (0 shkelje). Nuk është dorëzuar ende në portal; po të pranohej njësoj, do të ishte mbi vendin 3 (−6444.772) dhe nën vendin 2.
+- **Rafinimi në ekzekutimin 2 të hershëm:** nga −6398.4 në −6404.31, final −6404.22 (+5.6 pikë).
 
 ## 4. Pse këta algoritme, dhe krahasimi
-**Çka është e matur:** vetëm SMS-EMOA dhe versioni memetik janë ekzekutuar mbi UDP-në e vërtetë (shih seksionin 3).
-Random, GA, DE dhe NSGA-II (versioni ynë) janë implementuar, por **nuk kanë matje me të njëjtën kohë** mbi problemin e vërtetë; vetëm baza pymoo NSGA-II është matur, me buxhet shumë më të vogël (shih seksionin 3). Prandaj nuk mund të thuhet me prova
-që SMS-EMOA është më i miri; është zgjedhja ime për arsyet e mëposhtme (arsyetim, jo rezultat testimi):
+**Çka është e matur:** të gjashtë algoritmet u krahasuan me të njëjtën kohë (20 min, 3 seed-e) në benchmark D (tabela më sipër). Ekzekutimet e gjata (600 min dhe më tej) janë bërë vetëm me memetic dhe GA, dhe pipeline-i përfundimtar (GA, pastaj feta f2, pastaj rafinim CMA-ES) u ndërtua mbi bazën e atyre matjeve. Dallimet mes GA, memetic, SMS-EMOA dhe NSGA-II janë brenda zhurmës. Zgjedhja e SMS-EMOA si bazë është arsyetim, jo fitues i provuar:
 - Score-i i sfidës është hipervolumi. SMS-EMOA heq në çdo hap pikën me kontributin më të vogël në hipervolum, pra optimizon
   drejtpërdrejt metrikën e vlerësimit. NSGA-II përdor distancën "crowding", që është një zëvendësues i tërthortë.
 - Random Search nuk shfrytëzon strukturën e frontit; shërben si bazë krahasimi.
 - GA dhe DE (pa prerjen me hipervolum) nuk kanë mekanizëm që të mbajë frontin e plotë me 100 zgjidhje drejt hipervolumit.
 - Variablat e plota (S, P, F, rover-at) kërkojnë lëvizje të synuara (sweep, oracle), që algoritmet e përgjithshme nuk i kanë.
 
-**Si të merret përgjigjja e matur:** ekzekuto `notebooks/D_benchmark_algorithms.ipynb` në Kaggle (Save & Run All). Ai ekzekuton të gjashtë
-algoritmet me të njëjtën kohë dhe seed dhe shkruan `benchmark_results.csv`. Plotëso tabelën më poshtë me rezultatet.
-
-| Algoritmi | Rezultati (15 min, seed 1) |
-|---|---|
-| Random Search | — |
-| GA | — |
-| DE | — |
-| NSGA-II | — |
-| SMS-EMOA | — |
-| Memetik (SMS-EMOA + kërkim lokal) | — |
-
 ## 5. Kufizimet
-- Qëllimi −6446 nuk u arrit (më i miri −6440.26; mungojnë ≈6 pikë). Rafinimi ngec shpejt (pas rreth 20 minutash nuk lëvizi më), por më shumë kohë eksplorimi ndihmoi: shih seksionin 3.
-- Ekzekutimi final përdorte versionin pa best-so-far (rafinimi ra me 0.11 pikë). Versioni aktual i `solver.py` e ka rregulluar këtë (çdo raund nis nga versioni më i mirë), por rregullimi nuk është provuar ende mbi UDP-në e vërtetë.
-- Krahasimi Random/GA/DE/NSGA-II nuk është kryer; vetëm SMS-EMOA/memetik është matur në ekzekutime të gjata.
-- Vlerësuesi i shpejtë u verifikua kundrejt UDP-së në 2 pika provë (diferencë relative 6·10⁻¹⁶); `--verify` me më shumë pika e forcon pretendimin.
-- Rezultatet vijnë nga një seed; dispersioni mes seed-eve nuk është matur.
-- Hapat e mundshëm: ruajtje best-so-far, shumë seed-e me `--merge`, rinisje nga zona të ndryshme orbitash (e paprovuar).
+- **Variancë e madhe mes seed-eve:** në 600 min ekzekutimet dallojnë 12+ pikë, dhe në iterimin e tretë N2 dhe N3 dallojnë 4.3 pikë. Mbështetemi në disa seed-e paralele, jo në një provë të vetme.
+- **Efektet e fazave nuk janë ndarë:** nuk kemi ekzekutim kontrolli (vetëm rafinim, pa feta f2), prandaj nuk dihet sa fitim vjen nga feta dhe sa nga rafinimi.
+- **Pikë e refuzuar:** në fillimin e M një nga 100 pikat e L u refuzua si e papranueshme në rivlerësim; shkaku nuk është diagnostikuar. Fronti përfundimtar nuk ka asnjë shkelje.
+- **Dorëzimi:** nuk është bërë në portalin ESA; formati dhe kufiri prej 100 zgjidhjesh nuk janë konfirmuar nga faqja e tyre. Hipervolumi përfundimtar u llogarit me kod të thjeshtë Python, jo me `pygmo` të ESA-s (formula e njëjtë).
+- **Leaderboard-i** është nga një ngjitje e përdoruesit, jo e verifikuar nga burimi.
+- **Rezultatet e dy ekzekutimeve** me logje −6445.11 dhe −6445.56 nuk kanë skedar JSON në dorë dhe nuk janë përfshirë në bashkim.
 
 ## Verifikimi përfundimtar
 `solution/submission_BEST_-6447.27.json` (bashkim i frontit N2 dhe N3): 100 vektorë, brenda kufijve, 100 unikë. Me `udp.fitness` zyrtare në Kaggle: 0/100 shkelje, marzhi i rovers ≥223 km, i satelitëve ≥311 km, score −6447.272375 (hipervolumi llogaritur me kod të thjeshtë Python, jo `pygmo`). Rezultati nuk është dorëzuar ende në portalin ESA nga ne.
